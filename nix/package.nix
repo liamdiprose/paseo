@@ -106,6 +106,7 @@ buildNpmPackage rec {
 
     # Web UI Assets
     cp -r packages/server/dist/server/web-ui $out/lib/paseo/packages/server/dist/server/
+    cp -r packages/server/dist/server/server/speech $out/lib/paseo/packages/server/dist/server/server/
 
     # Create wrapper for the server entry point (for systemd / direct use)
     mkdir -p $out/bin
